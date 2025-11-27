@@ -1,0 +1,120 @@
+.grid-three-columns
+ {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    -moz-column-gap: 16px;
+    column-gap: 16px;
+    row-gap: 16px;
+}
+
+.grid-col-gap-sm {
+    -moz-column-gap: 24px!important;
+    column-gap: 24px !important;
+}
+
+.grid-row-gap-md {
+    row-gap: 32px !important;
+}
+
+.m-t-sm {
+    margin-top: 24px !important;
+}
+
+.card--vertical {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.card {
+    --card-border-color: #E5E7EB;
+    --card-link-color: #1371C3;
+    --card-text-color: #6B7280;
+    --card-blue-color: #00598F;
+    --card-green-color: #1B8D6F;
+    --card-red-color: #FB574B;
+    display: flex;
+    padding: 20px 16px;
+    /* flex-direction: row; */
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--card-border-color);
+    background: white;
+    cursor: pointer;
+    transition: all .2s 
+ease-in-out;
+    position: relative;
+}
+
+
+
+.truncate-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-cta-button {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: #1371c3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 38px;
+    padding: 8px 12px;
+    text-align: center;
+    box-sizing: border-box;
+    border: 1px solid #CFD7DE;
+    border-radius: 4px;
+}
+
+.card-cta-button:hover {
+    background: #EBF5FF;
+    border-color: #1371c3;
+}
+
+.provider-card-vertical-component:hover .card-cta-button {
+    background: #EBF5FF;
+    border-color: #1371c3;
+}
+
+.tag-label-products {
+    display: flex;
+    align-items: center;
+    padding: 4px 16px;
+    border: 1px solid blue;
+    background-color: #fff;
+    border-radius: 24px;
+    width: -moz-fit-content;
+    width: fit-content;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    transition: background-color .3s 
+ease;
+color: blue;
+font-size: 12px;
+}
+
+.tag-label-free {
+    display: flex;
+    align-items: center;
+    padding: 4px 16px;
+    border: 1px solid green;
+    background-color: #fff;
+    border-radius: 24px;
+    width: -moz-fit-content;
+    width: fit-content;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    transition: background-color .3s 
+ease;
+color: green;
+font-size: 12px;
+}

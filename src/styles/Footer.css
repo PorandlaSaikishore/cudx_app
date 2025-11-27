@@ -1,0 +1,14 @@
+.footer
+ {
+    padding: 64px 0;
+    background-color: #edeff27a;
+}
+
+.grid-five-columns
+ {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    -moz-column-gap: 16px;
+    column-gap: 16px;
+    row-gap: 16px;
+}

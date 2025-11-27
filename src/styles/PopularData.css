@@ -1,0 +1,132 @@
+.grid-three-columns
+ {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    -moz-column-gap: 16px;
+    column-gap: 16px;
+    row-gap: 16px;
+}
+
+.grid-col-gap-sm {
+    -moz-column-gap: 24px!important;
+    column-gap: 24px !important;
+}
+
+.grid-row-gap-md {
+    row-gap: 32px !important;
+}
+
+.m-t-sm {
+    margin-top: 24px !important;
+}
+
+.card--vertical {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.card {
+    --card-border-color: #E5E7EB;
+    --card-link-color: #1371C3;
+    --card-text-color: #6B7280;
+    --card-blue-color: #00598F;
+    --card-green-color: #1B8D6F;
+    --card-red-color: #FB574B;
+    display: flex;
+    padding: 20px 16px;
+    /* flex-direction: row; */
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--card-border-color);
+    background: white;
+    cursor: pointer;
+    transition: all .2s 
+ease-in-out;
+    position: relative;
+}
+
+.provider-card-vertical-component__banner
+ {
+    --card-banner-radius: 11px;
+    --card-banner-height: 107px;
+    width: calc(100% + 32px);
+    height: auto;
+    margin: -20px -16px 0;
+    line-height: 0;
+}
+
+.provider-card-vertical-component__banner img
+ {
+    height: var(--card-banner-height);
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    border-top-left-radius: var(--card-banner-radius);
+    border-top-right-radius: var(--card-banner-radius);
+}
+
+.provider-review-card {
+    border: 1px solid #E7EBEF;
+    border-radius: 4px;
+    padding: 12px;
+    background-color: #f8f9fc;
+}
+
+.provider-review-card__image {
+    width: 100%;
+    border-radius: 100%;
+    max-width: 36px;
+    height: 36px;
+    background-color: #00598f;
+    color: #fcfcfd;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.provider-review-card__header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    gap: 12px;
+}
+
+.truncate-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-cta-button {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: #1371c3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 38px;
+    padding: 8px 12px;
+    text-align: center;
+    box-sizing: border-box;
+    border: 1px solid #CFD7DE;
+    border-radius: 4px;
+}
+
+.card-cta-button:hover {
+    background: #EBF5FF;
+    border-color: #1371c3;
+}
+
+.provider-card-vertical-component:hover .card-cta-button {
+    background: #EBF5FF;
+    border-color: #1371c3;
+}
